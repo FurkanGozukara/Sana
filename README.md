@@ -1,3 +1,75 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# NVIDIA SANA: 4K Text to Image App for 8 GB GPUs
+
+**SANA by NVIDIA Labs with a SECourses Gradio app: 1024x1024 images on 4 GB, 2048x2048 on 6 GB and 4096x4096 on 8 GB GPUs, with 1-click installers for Windows and cloud.**
+
+<a href="https://www.patreon.com/posts/116474081"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="NVIDIA SANA 1-Click Installers &amp; Gradio App: 4K Images on 8 GB VRAM"></a>
+<a href="https://furkangozukara.com/apps/nvidia-sana-1-click-installers-gradio-app-4k-images-on-8-gb-vram/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=KW-MHmoNcqo"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[NVIDIA SANA 1-Click Installers & Gradio App: 4K Images on 8 GB VRAM](https://www.patreon.com/posts/116474081)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [NVlabs/Sana](https://github.com/NVlabs/Sana)
+
+SANA is a fast text to image model by NVIDIA Labs that can create pictures up to 4096x4096 pixels. A strong image compressor and linear attention keep it quick on normal graphics cards.
+
+SECourses wrote its own apps for this fork, `app/secourses_app.py` and the Diffusers version `app/secourses_diff_app.py`, with aspect ratio presets and four VRAM optimizations. The installers for Windows, RunPod, Massed Compute and a free Kaggle account download this repository.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=KW-MHmoNcqo"><img src="https://img.youtube.com/vi/KW-MHmoNcqo/maxresdefault.jpg" width="100%" alt="Native 4 MP AI Images, Fast on Low VRAM: NVIDIA SANA Step-by-Step Tutorial (Windows, Cloud, Kaggle)"></a><br><a href="https://www.youtube.com/watch?v=KW-MHmoNcqo"><b>Native 4 MP AI Images, Fast on Low VRAM: NVIDIA SANA Step-by-Step Tutorial (Windows, Cloud, Kaggle)</b></a><br><a href="https://furkangozukara.com/videos/native-4-mp-ai-images-fast-on-low-vram-nvidia-sana-step-by-step/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=GjENQfHF4W8"><img src="https://img.youtube.com/vi/GjENQfHF4W8/maxresdefault.jpg" width="100%" alt="NVIDIA SANA Gets a Huge Upgrade: Native 16 MP Text-to-Image on 8 GB VRAM"></a><br><a href="https://www.youtube.com/watch?v=GjENQfHF4W8"><b>NVIDIA SANA Gets a Huge Upgrade: Native 16 MP Text-to-Image on 8 GB VRAM</b></a><br><a href="https://furkangozukara.com/videos/16-mp-ai-images-on-an-8-gb-gpu-nvidia-sana-4k-running-locally-january/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [NVIDIA SANA 1-Click Installers & Gradio App: 4K Images on 8 GB VRAM](https://furkangozukara.com/apps/nvidia-sana-1-click-installers-gradio-app-4k-images-on-8-gb-vram/): NVIDIA Labs SANA text-to-image model in an improved SECourses Gradio app; with all 4 VRAM optimizations, 1K images need 4 GB, 2K 6 GB and 4K 8 GB GPUs.
+- [SANA Tutorial: Fast Ultra HD Text to Image on Windows, Cloud & Kaggle](https://furkangozukara.com/apps/sana-tutorial-fast-ultra-hd-text-to-image-on-windows-cloud-kaggle/): NVIDIA SANA 2K is a fast 4 megapixel text to image model; this tutorial uses our Gradio app to generate 2048x2048 images on a PC and in the cloud.
+- [SANA 4K: 16 MP (4096x4096) Images Under 8 GB VRAM With New Optimizations](https://furkangozukara.com/apps/sana-4k-16-mp-4096x4096-images-under-8-gb-vram-with-new-optimizations/): SANA 4K model now generates 16 megapixel (4096x4096) raw images with under 8 GB VRAM after the app moved to the Diffusers pipeline with big VRAM optimizations.
+- [Best Local AI Image Model 2026: 6 Tested on Text, Edits and VRAM](https://furkangozukara.com/guides/best-local-ai-image-model/): Six open image models on 11 poster and photo-edit jobs: seconds, peaks, text errors, side-by-side outputs, a pick per GPU from 8 to 32 GB, free ComfyUI steps.
+- [AI Image Generation and Editing Apps](https://furkangozukara.com/topics/ai-image/): Text-to-image and image editing apps and guides: Qwen Image, FLUX, HiDream, SANA, Forge, Automatic1111, InstantID, IC-Light, background removal and more.
+
+## 🧩 Related SECourses apps and posts
+
+- **[SwarmUI Auto Installer & Ultimate Image and Video Model Downloader](https://www.patreon.com/posts/114517862)**: SwarmUI auto installer with extensions plus a unified AI models downloader for SwarmUI, ComfyUI, Automatic1111 and Forge, with 105 ready SwarmUI presets. ([guide](https://furkangozukara.com/apps/swarmui-auto-installer-ultimate-image-and-video-model-downloader/))
+- **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**: ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models. ([guide](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/))
+- **[NVIDIA SANA Model Released: Speed and VRAM Tests, 1-Click Installers](https://www.patreon.com/posts/116531341)**: NVIDIA Labs developed SANA and published its weights and a Gradio demo app; with default settings an image takes 2 s on an RTX 4090 and 9.5 s on an RTX 3060. ([guide](https://furkangozukara.com/apps/nvidia-sana-model-released-speed-and-vram-tests-1-click-installers/))
+
+## ❓ Questions and answers
+
+**How much VRAM does SANA need?**
+
+With all four optimizations of the SECourses app: 4 GB for 1K images, 6 GB for 2K and 8 GB for 4K.
+
+**Where do I download the SANA installer?**
+
+It is attached to the [SANA post on Patreon](https://www.patreon.com/posts/116474081), with a Kaggle notebook for people without a GPU.
+
+**Can SANA run for free online?**
+
+Yes. The Kaggle notebook in the same post runs the app on a free Kaggle account.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <p align="center" style="border-radius: 10px">
   <img src="asset/logo.png" width="35%" alt="logo"/>
 </p>
